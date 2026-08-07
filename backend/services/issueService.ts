@@ -1,5 +1,5 @@
 
-import Issue from "../models/Issue.js"
+import Issue from "../models/IssueModel.js"
 
 interface IssueType {
   (issueData :any) : Promise<any>
@@ -11,7 +11,8 @@ class IssueServices {
   }
 
   static getIssues = async() => {
-    await Issue.find()
+   return await Issue.find();
+    
   } 
 }
 

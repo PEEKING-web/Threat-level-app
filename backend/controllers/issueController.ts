@@ -22,3 +22,5 @@ const getIssues = async (req: Request, res: Response): Promise<void> => {
     res.status(500).json({success: false , message : "Cant find Issues" , error : error})
   }
 }
+
+export {createIssue , getIssues}
