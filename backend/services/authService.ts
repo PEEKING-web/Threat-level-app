@@ -8,9 +8,14 @@ class UserService {
   static createUser = async(Data:any) => {
     await User.create(Data)
   }
-   static getIssues = async() => {
+   static getUsers = async() => {
       await User.find()
-    } 
+    }
+    
+    static getUserById = async(id:string) => {
+      await User.findById(id)
+    }
 }
+
 
 export default UserService
